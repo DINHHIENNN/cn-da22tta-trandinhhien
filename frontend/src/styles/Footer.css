@@ -1,0 +1,136 @@
+/* File: frontend/src/styles/Footer.css (Chủ đề Dark Navy & Amber) */
+
+/* --- Định nghĩa biến màu cho dễ quản lý --- */
+:root {
+    --primary-color: #002d62; /* CHỈNH: Xanh Navy Cực Đậm (Nền Footer Chính) */
+    --accent-color: #ffc107; /* CHỈNH: Vàng Amber/Cam (Điểm nhấn, Hover Link) */
+    --link-color: #cccccc;  /* Màu liên kết cơ bản */
+    --text-color: #f0f0f0;  /* Màu chữ chính */
+    --dark-section-bg: #001a38; /* Xanh Thẫm (Nền Bản quyền) */
+    --social-bg: #004d99; /* Xanh Trung bình cho nền Icon */
+}
+
+.footer {
+    background-color: var(--primary-color); 
+    color: var(--text-color); 
+    padding: 50px 0 0; /* Tăng padding trên để có không gian */
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 4% 50px; /* Tăng padding ngang và dưới */
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px; /* Thêm khoảng cách giữa các cột */
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px; /* Giảm min-width để linh hoạt hơn trên tablet */
+    margin-bottom: 20px;
+}
+
+/* Tiêu đề và Logo */
+.footer-section h2, .footer-logo {
+    color: var(--accent-color); /* Màu Vàng Amber nổi bật */
+    margin-bottom: 25px;
+    font-size: 1.6rem; /* Tiêu đề lớn hơn */
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+/* Phần giới thiệu */
+.footer-section.about p {
+    font-size: 0.95rem;
+    color: var(--link-color);
+}
+
+/* Liên kết */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 12px; /* Khoảng cách giữa các mục liên kết */
+}
+
+.footer-section a {
+    color: var(--link-color);
+    text-decoration: none;
+    transition: color 0.3s, padding-left 0.3s;
+    display: inline-block; /* Quan trọng cho hiệu ứng padding-left */
+}
+
+.footer-section a:hover {
+    color: var(--accent-color); /* Vàng Amber cho hover */
+    padding-left: 5px; /* Hiệu ứng trượt nhẹ */
+}
+
+/* Icons liên hệ */
+.footer-section.contact p {
+    font-size: 0.95rem;
+    color: var(--link-color);
+    margin-bottom: 15px;
+}
+
+.footer-section.contact i {
+    color: var(--accent-color); /* Icon màu Vàng Amber */
+    margin-right: 10px;
+    width: 20px; /* Cố định chiều rộng icon để căn chỉnh */
+    text-align: center;
+}
+
+/* Icons mạng xã hội */
+.social-links {
+    margin-top: 20px;
+}
+
+.social-links a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px; /* Icon lớn hơn */
+    height: 40px; /* Icon lớn hơn */
+    background-color: var(--social-bg); 
+    color: white;
+    font-size: 1.1rem;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: transform 0.3s ease, background-color 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.social-links a:hover {
+    background-color: var(--accent-color); /* Màu Vàng Amber cho hover */
+    transform: translateY(-3px) scale(1.05); /* Hiệu ứng nổi */
+}
+
+/* Phần Bản quyền */
+.footer-bottom {
+    background-color: var(--dark-section-bg); /* Nền cực tối cho phần bản quyền */
+    color: var(--link-color);
+    text-align: center;
+    padding: 20px 0; /* Tăng padding */
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1); /* Đường viền mỏng, mờ */
+}
+
+/* --- Media Queries cho Responsive (Tối ưu hóa bố cục) --- */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0 4% 30px;
+        gap: 20px;
+    }
+
+    .footer-section {
+        min-width: 100%;
+        margin-bottom: 20px;
+    }
+}

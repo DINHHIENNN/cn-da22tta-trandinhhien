@@ -1,0 +1,161 @@
+/* ===== Teacher Stats - Simple Vertical ===== */
+.teacher-stats {
+    padding: 20px;
+    background: #f9fafb;
+}
+
+/* Tiêu đề */
+.teacher-stats h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.teacher-stats h3 {
+    margin-top: 24px;
+    margin-bottom: 10px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* ===== Thống kê tổng (xếp dọc) ===== */
+.teacher-stats > div > div:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.teacher-stats > div > div:first-child > div {
+    background: white;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.teacher-stats > div > div:first-child > div > div:first-child {
+    color: #374151;
+    font-size: 14px;
+}
+
+.teacher-stats > div > div:first-child > div > div:last-child {
+    font-weight: 600;
+    font-size: 16px;
+    color: #111827;
+}
+
+/* ===== Input ===== */
+.teacher-stats input {
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+}
+
+/* ===== Table ===== */
+.admin-users-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.admin-users-table th,
+.admin-users-table td {
+    padding: 10px 12px;
+    font-size: 14px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.admin-users-table th {
+    background: #f3f4f6;
+    font-weight: 600;
+}
+
+.admin-users-table tr:last-child td {
+    border-bottom: none;
+}
+/* Thu gọn chiều ngang 4 ô thống kê */
+.teacher-stats > div > div:first-child > div {
+    width: 23%;
+    min-width: 320px;          /* tránh quá nhỏ */
+    margin-bottom: 10px;
+    padding: 14px 18px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    background: #fff;
+}
+
+/* Giữ khoảng cách đẹp */
+.teacher-stats > div > div:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+/* Khối chi tiết theo khóa học */
+.teacher-stats > div:last-child {
+    max-width: 900px;      /* thu hẹp lại */
+    margin-top: 32px;
+}
+
+/* Dòng chọn khóa học */
+.teacher-stats select {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+}
+
+/* Box thông tin khóa học */
+.teacher-stats > div:last-child > div {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 16px 18px;
+}
+
+/* 3 dòng tổng kết */
+.teacher-stats > div:last-child > div > div:not(:last-child) {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* Bảng học viên */
+.teacher-stats table {
+    margin-top: 12px;
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Header bảng */
+.teacher-stats table thead {
+    background: #f8fafc;
+}
+
+/* Cell */
+.teacher-stats table th,
+.teacher-stats table td {
+    padding: 10px 12px;
+    font-size: 14px;
+}
+/* Cho phần chi tiết khóa học full width */
+.teacher-stats > div:last-child {
+    max-width: 100% !important;
+}
+
+/* Box nội dung bên trong */
+.teacher-stats > div:last-child > div {
+    max-width: 100%;
+    width: 100%;
+}
+
+/* Bảng full ngang */
+.teacher-stats table {
+    width: 100%;
+}
+

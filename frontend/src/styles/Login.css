@@ -1,0 +1,98 @@
+/* File: frontend/src/styles/Auth.css */
+
+/* Định nghĩa lại biến màu chính */
+:root {
+    --primary: #004d99; /* Xanh Navy */
+    --accent-color: #1e90ff; /* Xanh dương sáng */
+    --text-dark: #1a1a1a;
+    --text-light: #5f6c7b;
+    --white: #ffffff;
+    --background-subtle: #f8faff; /* Nền nhẹ */
+    --input-border: #e0e0e0;
+}
+
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Chiều cao bằng viewport trừ đi Navbar/Footer */
+    min-height: calc(100vh - 150px); 
+    padding: 40px 20px;
+    background-color: var(--background-subtle);
+}
+
+.auth-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+.auth-card h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: var(--text-dark);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--input-border);
+    border-radius: 10px;
+    font-size: 16px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(30, 144, 255, 0.15);
+    outline: none;
+}
+
+/* Nút Đăng nhập/Đăng ký */
+.btn-auth-primary {
+    width: 100%;
+    padding: 14px;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn-auth-primary:hover {
+    background: #003366;
+    transform: translateY(-1px);
+}
+
+.auth-footer {
+    margin-top: 25px;
+    font-size: 15px;
+    color: var(--text-light);
+}
+
+.auth-footer a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 600;
+}

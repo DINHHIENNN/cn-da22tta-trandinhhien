@@ -1,0 +1,102 @@
+/* File: frontend/src/styles/SearchBarAndFilter.css */
+
+:root {
+    --primary-color: #0056b3; 
+    --accent-color: #007bff;
+    --light-bg: #e6f0ff; /* Màu nền nhẹ cho khu vực tìm kiếm/lọc */
+}
+
+.filter-container {
+    margin-top: -10px;
+    padding: 20px 40px;
+    background-color: var(--light-bg);
+    border-bottom: 1px solid #cce0ff;
+}
+
+/* --- 1. THANH TÌM KIẾM CHÍNH --- */
+.main-search-bar {
+    display: flex;
+    max-width: 800px;
+    margin: 0 auto 20px; /* Căn giữa và tạo khoảng cách */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.search-input-main {
+    flex-grow: 1;
+    padding: 12px 20px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-button-main {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+
+.search-button-main:hover {
+    background-color: var(--hover-color);
+}
+
+/* --- 2. KHU VỰC BỘ LỌC --- */
+.filter-group-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-top: 10px;
+}
+
+.filter-icon {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+}
+
+.filter-label {
+    font-weight: 600;
+    color: #333;
+}
+
+.filter-group label {
+    font-weight: 500;
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+.filter-group select {
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+    cursor: pointer;
+    background-color: white;
+    transition: border-color 0.2s;
+}
+
+.filter-group select:focus {
+    border-color: var(--accent-color);
+}
+
+.apply-filter-btn {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.2s;
+}
+
+.apply-filter-btn:hover {
+    background-color: var(--primary-color);
+}

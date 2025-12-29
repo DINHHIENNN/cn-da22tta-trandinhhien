@@ -1,0 +1,16 @@
+.assignment-container{max-width:1100px;margin:20px auto;padding:24px;background:#f7fcfd;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06);}
+.assignment-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.assignment-left{flex:1;min-width:360px}
+.assignment-right{width:360px;flex-shrink:0}
+.assignment-meta p{margin:6px 0;color:#333}
+.assignment-card{background:#fff;border-radius:10px;padding:14px;margin-top:12px;border:1px solid #eef6f7}
+.quiz-list .quiz-item{background:#ffffff;border:1px solid #eef6f7;padding:12px;border-radius:8px}
+.btn-primary{color:#fff;padding:8px 12px;border-radius:8px;border:none}
+.status-chip{display:inline-block;padding:4px 8px;border-radius:999px;font-size:12px}
+.status-done{background:#28a745;color:#fff}
+.status-pending{background:#f59e0b;color:#fff}
+.audio-player{width:100%;border-radius:8px;overflow:hidden}
+@media (max-width:900px){.assignment-container{padding:16px}.assignment-right{width:100%;order:2}.assignment-left{order:1}}
+
+.assignment-bottom-left-badge{position:fixed;left:16px;bottom:16px;background:#28a745;color:#fff;padding:8px 12px;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.12);z-index:9999;font-weight:600}
+

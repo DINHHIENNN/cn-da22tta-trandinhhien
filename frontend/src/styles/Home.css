@@ -1,0 +1,230 @@
+/* ========================================================== */
+/* KHỞI TẠO CHUNG VÀ KHẮC PHỤC LỖI TRƯỢT NGANG */
+/* ========================================================== */
+
+*, *::before, *::after {
+    box-sizing: border-box; 
+}
+
+body {
+    margin: 0; 
+    font-family: 'Arial', sans-serif;
+    color: #1a1a1a;
+    background-color: #eaf8fa; 
+    overflow-x: hidden; 
+}
+
+/* --- Global Utilities (Buttons) --- */
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    padding: 14px 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    background-color: #00bf8c; 
+    color: #ffffff; 
+    border-radius: 50px; 
+    transition: all 0.3s ease;
+    /* //box-shadow: 0 8px 25px rgba(0, 191, 140, 0.5);  */
+}
+
+.btn-primary:hover {
+    background-color: #00a87a;
+    transform: translateY(-3px);
+    /* box-shadow: 0 12px 30px rgba(0, 191, 140, 0.6); */
+}
+
+/* ========================================================== */
+/* 1. HERO SECTION STYLES (Khoảng cách đã tối ưu)            */
+/* ========================================================== */
+
+.hero {
+    padding: 0px 8%;
+    min-height: 400px;
+    position: relative;
+    overflow: hidden;
+
+    /* 🌿 Gradient xanh lá nhạt → đậm hơn */
+    background: linear-gradient(
+    135deg,
+    #e8f6ff 0%,   /* xanh biển rất nhạt */
+    #c6e9fb 45%,  /* xanh biển nhạt */
+    #9fd4f7 100%  /* xanh biển trung bình */
+    
+);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    background: linear-gradient(to bottom, rgba(255,255,255,0) 0%, #ffffff 100%);
+}
+
+
+/* TẠO VÙNG BACKGROUND NHỎ TRÒN */
+.hero::before {
+    content: "";
+    position: absolute;
+    right: -150px;
+    top: -100px;
+    width: 650px;
+    height: 650px;
+    background: radial-gradient(circle, #ffd9f2 0%, #82c6ed 60%);
+    border-radius: 50%;
+    opacity: 0.8;
+    z-index: 1;
+}
+
+.hero-text {
+    max-width: 50%;
+    position: relative;
+    z-index: 10;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #1a1a1a;
+    /* Giữ nguyên khoảng cách tiêu đề dưới */
+    margin-bottom: 25px; 
+    line-height: 1.15;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #444444;
+    /* Giữ nguyên khoảng cách đoạn văn dưới */
+    margin-bottom: 40px; 
+    line-height: 1.6;
+}
+
+.hero-img {
+    max-width: 55%; 
+    height: auto;
+    border-radius: 15px; 
+    /* box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15); */
+    position: relative; 
+    z-index: 10; 
+}
+
+/* ========================================================== */
+/* 2. FEATURES SECTION STYLES (Đã đồng bộ Padding)           */
+/* ========================================================== */
+
+.features {
+    /* Đồng bộ Padding dọc (top/bottom) 100px */
+    padding: 30px 8%; 
+    text-align: center;
+    background-color: #ffffff; 
+}
+
+.features h2 {
+    font-size: 2.5rem; 
+    font-weight: 700;
+    color: #1a1a1a;
+    /* Tăng khoảng cách dưới tiêu đề lên 60px */
+    margin-bottom: 60px; 
+}
+
+.feature-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 30px;
+}
+
+.feature-card {
+    padding: 30px;
+    border-radius: 15px;
+    background-color: #ffffff; 
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); 
+    border: 1px solid #eee; 
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card h3 {
+    font-size: 1.3rem;
+    color: #00bf8c; 
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* ========================================================== */
+/* 3. TESTIMONIALS STYLES (Đã đồng bộ Padding)              */
+/* ========================================================== */
+
+.testimonials {
+    /* Đồng bộ Padding dọc (top/bottom) 100px */
+    padding: 30px 8%; 
+    background-color: #f0faff; 
+    text-align: center;
+    
+}
+
+.testimonials h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    /* Tăng khoảng cách dưới tiêu đề lên 60px */
+    margin-bottom: 60px; 
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.testimonial-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border: none;
+    position: relative;
+    text-align: left;
+}
+.testimonial-card::before {
+    content: '“';
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    font-size: 4rem;
+    color: #00bf8c;
+    opacity: 0.15;
+    line-height: 1;
+}
+
+.testimonial-card p {
+    font-style: italic;
+    color: #333;
+    line-height: 1.7;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.testimonial-card footer {
+    font-weight: 700;
+    color: #00bf8c; 
+    font-style: normal;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+}

@@ -1,0 +1,293 @@
+/* Students.css - Styled student list page */
+
+.students-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    min-height: calc(100vh - 200px);
+}
+
+.students-header {
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 20px;
+    transition: background-color 0.3s;
+}
+
+.btn-back:hover {
+    background-color: #5a6268;
+}
+
+.header-info {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 30px;
+    border-radius: 12px;
+    color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.header-info h1 {
+    margin: 0 0 10px 0;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.course-title {
+    font-size: 18px;
+    opacity: 0.95;
+    margin-bottom: 20px;
+}
+
+.stats-summary {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 12px 20px;
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+}
+
+.stat-item svg {
+    font-size: 24px;
+}
+
+.stat-item span {
+    font-size: 16px;
+}
+
+.stat-item strong {
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 80px 20px;
+    color: #6c757d;
+}
+
+.empty-state svg {
+    color: #dee2e6;
+    margin-bottom: 20px;
+}
+
+.empty-state h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #495057;
+}
+
+.empty-state p {
+    font-size: 16px;
+    color: #6c757d;
+}
+
+.students-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.student-card {
+    position: relative;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 24px;
+    transition: all 0.3s ease;
+    border: 1px solid #e9ecef;
+}
+
+.student-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    transform: translateY(-4px);
+}
+
+.student-number {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.student-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    color: white;
+    overflow: hidden;
+}
+
+.student-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.student-info {
+    text-align: center;
+}
+
+.student-name {
+    font-size: 22px;
+    font-weight: 700;
+    color: #212529;
+    margin-bottom: 20px;
+}
+
+.student-details {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+}
+
+.detail-item .icon {
+    color: #667eea;
+    font-size: 16px;
+    min-width: 20px;
+}
+
+.detail-item .label {
+    font-weight: 600;
+    color: #495057;
+    min-width: 100px;
+}
+
+.detail-item .value {
+    color: #212529;
+    flex: 1;
+    word-break: break-all;
+}
+
+.detail-item .student-id {
+    font-family: 'Courier New', monospace;
+    font-weight: 600;
+    color: #667eea;
+    cursor: help;
+}
+
+.student-status {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.status-badge.status-enrolled {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-badge.status-completed {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+.status-badge.status-in-progress {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-badge.status-giảng-dạy {
+    background-color: #e2e3e5;
+    color: #383d41;
+}
+
+.error-message {
+    text-align: center;
+    padding: 40px;
+    color: #dc3545;
+    font-size: 18px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .students-grid {
+        grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .students-container {
+        padding: 20px 15px;
+    }
+
+    .header-info {
+        padding: 20px;
+    }
+
+    .header-info h1 {
+        font-size: 24px;
+    }
+
+    .course-title {
+        font-size: 16px;
+    }
+
+    .students-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-card {
+        padding: 20px;
+    }
+
+    .stats-summary {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

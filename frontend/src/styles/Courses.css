@@ -1,0 +1,141 @@
+/* File: frontend/src/styles/Courses.css (Deep Blue Theme - ĐÃ TỐI ƯU) */
+
+/* --- Định nghĩa biến CSS (Theme) --- */
+:root {
+    --primary-color: #0056b3; /* Xanh Dương Đậm (Tiêu đề, Giáo viên) */
+    --accent-color: #007bff; /* Xanh Dương Sáng (Nút chi tiết) */
+    --hover-color: #003d7a;  /* Xanh Dương Sáng tối hơn khi hover */
+    --text-color-dark: #333333; /* Tiêu đề thẻ */
+    --text-color-medium: #666666; /* Mô tả thẻ */
+    --light-gray: #f9f9f9; /* Nền footer thẻ */
+    --white: #ffffff;
+}
+
+/* --- Khung ngoài của trang (Page Wrapper) --- */
+.page-courses-wrapper { 
+    /* Áp dụng nền gradient màu xanh nhạt, tạo cảm giác hiện đại và thoáng */
+    background: linear-gradient(
+        #ffffff 0%,
+        #f3f5f7 20%, 
+        #e0ecfb 100% /* Màu xanh nhạt hơn, ít gắt hơn #b3d4ff */
+    );
+    padding: 10px 0 50px;
+    min-height: 100vh;
+}
+
+.course-container {
+    padding: 40px 20px; /* Tăng padding trên dưới cho không gian */
+    max-width: 1200px; 
+    margin: 0 auto;
+}
+
+/* --- Định dạng Tiêu đề Trang --- */
+.course-container h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color); 
+    margin-bottom: 30px; 
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Định dạng Thông báo trống */
+.course-container > p {
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--text-color-medium);
+    padding: 50px 0;
+}
+
+/* --- Bố cục Grid cho Danh sách Khóa học --- */
+.course-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+}
+
+/* --- Thiết kế Thẻ Khóa học (Course Card) --- */
+.course-card {
+    /* ĐÃ LOẠI BỎ logic màu ngẫu nhiên CSS */
+    border-radius: 12px; /* Bo góc lớn hơn */
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    min-height: 250px;
+    /* Màu nền được áp dụng từ React (getRandomColor()) */
+}
+
+.course-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Đảm bảo Link bọc nội dung thẻ không làm mất padding/style */
+.card-content-link {
+    text-decoration: none;
+    color: inherit;
+    display: block; /* Quan trọng để link chiếm toàn bộ không gian */
+    flex-grow: 1;
+}
+
+.course-card-content {
+    padding: 20px;
+    flex-grow: 1; 
+}
+
+.course-card h2 {
+    font-size: 1.4rem;
+    color: var(--text-color-dark);
+    margin-top: 0;
+    margin-bottom: 10px;
+    height: 2.8em; 
+    overflow: hidden;
+}
+
+.course-card p {
+    font-size: 0.95rem;
+    color: var(--text-color-medium);
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* --- Phần Footer của Thẻ --- */
+.course-card-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #e0e0e0;
+    background-color: var(--light-gray);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.course-instructor {
+    font-size: 0.85rem;
+    color: var(--primary-color); 
+    font-weight: 600;
+}
+
+.btn-detail {
+    background-color: var(--accent-color); 
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px; /* Bo góc nhẹ hơn cho nút */
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none; /* Quan trọng: để link trông như nút */
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.btn-detail:hover {
+    background-color: var(--hover-color); 
+    transform: translateY(-1px);
+}
